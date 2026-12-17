@@ -13,7 +13,7 @@ public class AccountController {
     @GetMapping("/accounts")
     public List<Map<String, Object>> accounts() {
         return List.of(
-            Map.of("accountNo", "1001", "owner", "Budi", "balance", 5000000),
+            Map.of("accountNo", "1001", "owner", "Budi", "balance", 7500000),
             Map.of("accountNo", "1002", "owner", "Sari", "balance", 12000000)
         );
     }
